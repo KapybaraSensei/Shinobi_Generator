@@ -18,7 +18,7 @@
 
 ## 🚀 Как использовать
 
-🌐 **Онлайн-версия:** Просто откройте [https://kotyasensei.github.io/ShinobiGenerator/](https://kotyasensei.github.io/ShinobiGenerator/) в любом современном браузере.
+🌐 **Онлайн-версия:** Просто откройте [https://kapybarasensei.github.io/Shinobi_Generator/](https://kapybarasensei.github.io/Shinobi_Generator/) в любом современном браузере.
 
 💾 **Оффлайн-версия:** Скачайте файл `index.html` и откройте его в браузере. Работает без интернета!
 
